@@ -1,0 +1,4 @@
+keycode 133 = Super_L
+keycode 134 = Multi_key
+clear Mod4
+add Mod4 = Super_L
